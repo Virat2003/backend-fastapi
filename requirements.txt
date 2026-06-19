@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+langchain-core
+langchain-community
+langchain-tavily
+langgraph
+langchain-mistralai
+mistralai
+tavily-python
+beautifulsoup4
+requests
+pydantic
+python-multipart
+gunicorn
